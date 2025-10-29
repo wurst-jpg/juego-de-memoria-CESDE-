@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego de Memoria</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <main>
+        <header>
+            <h1>Juego de Memoria</h1>
+            <div class="stats-container">
+                <div class="stat">Puntuación: <span id="score">0</span></div>
+                <div class="stat">Vidas: <span id="lives">7</span></div>
+                <div class="stat">Tiempo: <span id="timer">0s</span></div>
+            </div>
+        </header>
+
+        <div class="game-board" id="gameBoard">
+            <!-- Las cartas se generarán con JavaScript -->
+        </div>
+    </main>
+
+    <!-- Pantalla de Game Over -->
+    <div id="gameOverScreen" class="overlay hidden">
+        <div class="popup">
+            <h2 id="gameOverTitle">¡Juego Terminado!</h2>
+            <p id="gameOverMessage">Te has quedado sin vidas.</p>
+            <button id="reviveButton" class="action-button">¡Revive y Sigue Jugando!</button>
+            <button id="restartButton" class="secondary-button">Jugar de Nuevo</button>
+        </div>
+    </div>
+
+    <!-- Modal de "Revivir" (Suscripción) -->
+    <div id="reviveModal" class="overlay hidden">
+        <div class="popup subscription-popup">
+            <h2>¡Vidas Ilimitadas!</h2>
+            <p>¡Solo <strong>$4.99/mes</strong> para Vidas Ilimitadas y Revivir al Instante!</p>
+            <button class="action-button">Suscríbete Ahora</button>
+            <button id="closeModalButton" class="secondary-button">No Gracias</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
